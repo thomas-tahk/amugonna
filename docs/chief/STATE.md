@@ -1,10 +1,10 @@
 # Chief state
 
 Vision: [vision.md](vision.md)
-Phase: Deploy (personal) — local review passed 2026-11-08
-Branch: `local-core-allergens`, based on [merged M1](https://github.com/thomas-tahk/amugonna/pull/26).
-Next action: on owner OK, merge `local-core-allergens` → main (client prod auto-deploys with VITE_API_URL set), then phone gate.
-Waiting on owner: OK to put the branch live (merge to main), asked in chat 2026-12-13.
+Phase: Live (personal) — shipped 2026-12-13 via PR #29
+Branch: `main` (deploys automatically to Vercel).
+Next action: owner phone gate — sign in at https://amugonna-client.vercel.app, see own pantry/favorites. Then pick next work (login rate limit, delete 9 test users, M2).
+Waiting on owner: phone gate (asked in chat 2026-12-13).
 
 The prior session added ingredient exclusions and label confirmations, appearance settings, Korean recipe discovery and titles, private URL/text imports, favorites and notes, source-preserving edits, stable local sessions, backup tooling, and deployment preparation. See the [personal review plan](../superpowers/plans/2026-10-31-personal-review.md).
 

@@ -18,17 +18,20 @@ Owner tried the live personal build: works as remembered, but he wouldn't use it
 4. See 3 real, sourced recipes; staples assumed (non-protein basics); each shows what you'd still need and time. "Show me others" for 3 more.
 Full pantry list becomes optional (sharpens results), not required.
 
-**Variety:** the app's job, not the user's. Find real recipe pages on the web that fit, parse them with the existing importer, link to the source. User imports remain a bonus.
-**AI:** only to search/rank real recipes. Never presents a recipe without a real source (owner distrusts unsourced AI recipes).
+**Variety (decided 2026-12-13, no web search):** start from the 813 loaded recipes (TheMealDB + seed) plus a one-time Korean top-up; the pool grows as users add recipes (typed or paste-a-link) and opt in to share them. Recalls the platform plan: shared pool (seed + user-shared), personal library (own + saved), sharing opt-in, duplicate warning not block. Owner rejected live web search (2026-12-13) after research showed ~half of big sites block fetches and Korean coverage is thin.
+**Recipe display:** the full recipe formatted in the app, with credit and a link to the original; owner does not want people leaving the app to cook. Recipes shared from links keep credit + link; a quick takedown path per source if a site asks (risk accepted: research/recipe-display-rights.md).
+**AI:** no recipe invention. Not needed for the core loop now.
+**Sign-in for others:** Sign in with Google + try-without-account mode (no email/domain needed; research/transactional-email.md). Chief's call 2026-12-13, owner may override.
 **Audience:** public. Others must be able to use it so he can show it off and gather feedback → open signup (drop the personal email gate), a no-account try mode, feedback button, abuse limits (login rate limit, per-user search caps), password reset email.
 
 **Done-gate (round 2):** On a weeknight, on my phone, I tap "chicken + quick" and within 30 seconds see 3 real, sourced recipes I'd actually make, and I cook one. A friend I send the link to can do the same without my help.
 
 **Assumptions (research queue):**
-- **Assumption:** a web search API exists that is free or near-free at ~100 users with caching. → research/recipe-search-api.md
-- **Assumption:** enough mainstream recipe sites publish schema.org Recipe data for the importer to parse search results reliably and fast. → research/recipe-page-coverage.md
-- **Assumption:** a public app may show search-found recipes as title, image, time, ingredient list and a source link (not full instructions) without legal risk. → research/recipe-display-rights.md
-- **Assumption:** a free transactional email option covers password reset at small scale. → research/transactional-email.md
+- Web search API: researched (research/recipe-search-api.md); moot, web search rejected.
+- Paste-a-link coverage: ~half of big sites block automated fetches; every unblocked page parsed; parser ignores totalTime (fix needed for effort filter). research/recipe-page-coverage.md
+- Display rights: ingredients/title/time/link low risk; copying steps and photos is the grey part; owner accepts with credit + takedown path. research/recipe-display-rights.md
+- Email: every provider needs an owned domain → use Google sign-in instead. research/transactional-email.md
+- **Assumption:** 813 recipes + a Korean top-up give good enough picks for "1–2 ingredients + effort + mood" before users add many. Still open; test with the matcher report and his use.
 - **Assumption:** "1–2 standout ingredients + effort + mood" gives better picks than full-pantry matching. Still open; only his use can test it.
 
 ## Intent (round 1, superseded by round 2)

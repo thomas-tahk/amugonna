@@ -1,9 +1,9 @@
 # Chief state
 
 Vision: [vision.md](vision.md)
-Phase: Research — Shape round 2 (vision.md, 2026-12-13): decide-tonight loop, public audience
+Phase: Shape round 2 → mockups (vision.md). Research done; web search rejected; seed + shared pool.
 Branch: `main` (deploys automatically to Vercel).
-Next action: fold 4 research files (search API, page coverage, display rights, email) into vision assumptions; then Plan + 3 UI mockup directions.
+Next action: mockups A/B/C at mockups/amugonna/30 → open needs-you issue #30 for his pick → Plan M2.
 Waiting on owner: nothing (phone gate passed 2026-12-13: "as I remember").
 
 The prior session added ingredient exclusions and label confirmations, appearance settings, Korean recipe discovery and titles, private URL/text imports, favorites and notes, source-preserving edits, stable local sessions, backup tooling, and deployment preparation. See the [personal review plan](../superpowers/plans/2026-10-31-personal-review.md).

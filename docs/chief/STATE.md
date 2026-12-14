@@ -3,8 +3,8 @@
 Vision: [vision.md](vision.md)
 Phase: Shape round 2 → mockups (vision.md). Research done; web search rejected; seed + shared pool.
 Branch: `main` (deploys automatically to Vercel).
-Next action: mockups A/B/C at mockups/amugonna/30 → open needs-you issue #30 for his pick → Plan M2.
-Waiting on owner: pick A/B/C — https://github.com/thomas-tahk/amugonna/issues/30
+Next action: after his pick, Plan M2 (decide-tonight loop, shared pool, Google sign-in, try mode, feedback, login rate limit, totalTime parser, Korean top-up).
+Waiting on owner: pick look 1/2/3 (round 2 themed mockups, layout A, taste-judge passed) — https://github.com/thomas-tahk/amugonna/issues/31
 
 The prior session added ingredient exclusions and label confirmations, appearance settings, Korean recipe discovery and titles, private URL/text imports, favorites and notes, source-preserving edits, stable local sessions, backup tooling, and deployment preparation. See the [personal review plan](../superpowers/plans/2026-10-31-personal-review.md).
 

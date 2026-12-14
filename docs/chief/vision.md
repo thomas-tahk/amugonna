@@ -24,6 +24,8 @@ Full pantry list becomes optional (sharpens results), not required.
 **Sign-in for others:** Sign in with Google + try-without-account mode (no email/domain needed; research/transactional-email.md). Chief's call 2026-12-13, owner may override.
 **Audience:** public. Others must be able to use it so he can show it off and gather feedback → open signup (drop the personal email gate), a no-account try mode, feedback button, abuse limits (login rate limit, per-user search caps), password reset email.
 
+**Mockup round 1 verdict (2026-12-13, #30):** layout A (one screen, tiles, picks update live). Changes: picks not limited to 3 (3 first, then deep-dive into all viable options); the flow must land on one chosen recipe. Look rejected: generic-AI palette, crude-simple elements, nothing from the subject (cooking, fridge, Korean food, 아무거나). "What caught your eye?" rejected; needs a snappier question.
+
 **Done-gate (round 2):** On a weeknight, on my phone, I tap "chicken + quick" and within 30 seconds see 3 real, sourced recipes I'd actually make, and I cook one. A friend I send the link to can do the same without my help.
 
 **Assumptions (research queue):**

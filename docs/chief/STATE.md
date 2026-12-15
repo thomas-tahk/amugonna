@@ -4,7 +4,7 @@ Vision: [vision.md](vision.md)
 Phase: Shape round 2 → mockups (vision.md). Research done; web search rejected; seed + shared pool.
 Branch: `main` (deploys automatically to Vercel).
 Next action: after his pick, Plan M2 (decide-tonight loop, shared pool, Google sign-in, try mode, feedback, login rate limit, totalTime parser, Korean top-up).
-Waiting on owner: pick look 1/2/3 (round 2 themed mockups, layout A, taste-judge passed) — https://github.com/thomas-tahk/amugonna/issues/31
+Waiting on owner: look direction. Rounds 2 and 3 both rejected; owner wants a live re-discussion of the look at his Mac (not cloud). Round 2 held more aesthetic than round 3 — treat round 2 as the nearer base. No mockup work in cloud. — https://github.com/thomas-tahk/amugonna/issues/31
 
 The prior session added ingredient exclusions and label confirmations, appearance settings, Korean recipe discovery and titles, private URL/text imports, favorites and notes, source-preserving edits, stable local sessions, backup tooling, and deployment preparation. See the [personal review plan](../superpowers/plans/2026-10-31-personal-review.md).
 
@@ -18,4 +18,4 @@ Decision 2026-11-08: hosted DB = Neon free plan, a new database in his existing 
 
 Hosting done 2026-12-13: Vercel project `amugonna-server` (root server/, git-connected) + Neon `amugonna-db` (iad1) provisioned through Vercel Marketplace, env wired by Vercel; DIRECT_URL, JWT_SECRET, NODE_ENV, ALLOWED_ORIGINS, PERSONAL_ACCESS_EMAIL set (prod+preview). Local data copied, all table counts match. https://amugonna-server.vercel.app/health = DB Connected; stranger register = 403. Client VITE_API_URL = server /api (prod+preview). Preview links blocked by Vercel Authentication (turning it off was refused by the permission classifier).
 
-Updated: 2026-12-13
+Updated: 2026-12-15

@@ -1,10 +1,14 @@
 # Chief state
 
 Vision: [vision.md](vision.md)
-Phase: Shape round 2 → mockups (vision.md). Research done; web search rejected; seed + shared pool.
+Phase: Shape — the LOOK (live session at his Mac, not cloud). Layout A + flow settled; visual identity not.
 Branch: `main` (deploys automatically to Vercel).
-Next action: after his pick, Plan M2 (decide-tonight loop, shared pool, Google sign-in, try mode, feedback, login rate limit, totalTime parser, Korean top-up).
-Waiting on owner: pick look 1/2/3 (round 2 themed mockups, layout A, taste-judge passed) — https://github.com/thomas-tahk/amugonna/issues/31
+Next action: live re-discussion of the look with him (grilling, ground in references he reacts to, e.g. a moodboard of ~12 real-world references from very different worlds; he can't describe taste, so show, don't ask). No mockups until the direction is agreed.
+Look history (judge examples in ~/dotfiles/claude/judges/ui/examples/):
+- R1 generic AI kit (#30).
+- R2 Korean-themed Cookbook/Pojangmacha/Onggi: overt Korean = appropriation, BUT it "tried to hold to some semblance of aesthetic"; nearer base.
+- R3 Editorial/Mise en place/Weeknight (mockups/amugonna/31, d148e5e): his answer on #31 = A (feel), B (layout drifted), D (worse than R2), and C partly; "threw table and the kitchen sink out the window"; no cohesive aesthetic.
+Waiting on owner: the live look session (he's at the Mac; #31 closed). Cloud branch claude/park-look-discussion-1 holds a stale STATE note, safe to delete.
 
 The prior session added ingredient exclusions and label confirmations, appearance settings, Korean recipe discovery and titles, private URL/text imports, favorites and notes, source-preserving edits, stable local sessions, backup tooling, and deployment preparation. See the [personal review plan](../superpowers/plans/2026-10-31-personal-review.md).
 
@@ -18,4 +22,4 @@ Decision 2026-11-08: hosted DB = Neon free plan, a new database in his existing 
 
 Hosting done 2026-12-13: Vercel project `amugonna-server` (root server/, git-connected) + Neon `amugonna-db` (iad1) provisioned through Vercel Marketplace, env wired by Vercel; DIRECT_URL, JWT_SECRET, NODE_ENV, ALLOWED_ORIGINS, PERSONAL_ACCESS_EMAIL set (prod+preview). Local data copied, all table counts match. https://amugonna-server.vercel.app/health = DB Connected; stranger register = 403. Client VITE_API_URL = server /api (prod+preview). Preview links blocked by Vercel Authentication (turning it off was refused by the permission classifier).
 
-Updated: 2026-12-13
+Updated: 2026-12-18

@@ -26,6 +26,21 @@ Full pantry list becomes optional (sharpens results), not required.
 
 **Mockup round 1 verdict (2026-12-13, #30):** layout A (one screen, tiles, picks update live). Changes: picks not limited to 3 (3 first, then deep-dive into all viable options); the flow must land on one chosen recipe. Look rejected: generic-AI palette, crude-simple elements, nothing from the subject (cooking, fridge, Korean food, 아무거나). "What caught your eye?" rejected; needs a snappier question.
 
+**Shopping-list mockups verdict (2026-12-24, mockups/amugonna/32):** presentation of A liked (dinner first, then the list). Owner's problems with it, in his terms:
+- Never assume a protein: not every dish has one. Entry must work from any ingredient, or none.
+- Effort results are a mess; humans can't rate this many recipes, crowd voting is a can of worms.
+- Spice results are nonsense.
+- Local access matters: his city has a thin choice of Asian groceries, and a store that exists can still cost too much traffic/time/effort.
+- One-step-at-a-time cooking hides the big picture; the whole recipe must be visible at once.
+- Recipe pages are bare bones and don't help less experienced cooks. His ideas (not decisions): portions that rescale every amount, visuals for cuts/shapes, how-to help on demand, possibly AI-driven.
+
+**Pantry capture (owner, 2026-12-24; reverses "full pantry list is optional, M3"):** AI should set up what the user has, before any shopping: barcode, photos, or a mix, without requiring manual entry for everything. Afterwards the contents update from each shopping trip (several entry methods) and each meal cooked in the app. He calls it one of the biggest hindrances to actually using the app; explore fully.
+
+**Research results (2026-12-24):**
+- Effort and heat: two AI readings of the same 40 recipes agreed on effort 40/40, heat 36/40 (rest one step apart), total time within 25% 40/40. Shows consistency, not accuracy; the old rule-based labels matched only 21/40. Only 3 of 40 were quick, so recipe top-ups should favour fast weeknight dishes.
+- Pantry capture: [pantry-capture.md](research/pantry-capture.md). One confirm list behind photos, pasted orders, receipts, barcodes; have / low / out, not exact amounts. Photo accuracy still open, needs his real photos.
+- Recipe help and local access: [recipe-help-and-availability.md](research/recipe-help-and-availability.md). Whole recipe in one view, amounts inside steps, tap-a-term help, scale by multiplier. No usable local stock data, so easy / special trip / can't get, set by the user, plus swaps.
+
 **Done-gate (round 2):** On a weeknight, on my phone, I tap "chicken + quick" and within 30 seconds see 3 real, sourced recipes I'd actually make, and I cook one. A friend I send the link to can do the same without my help.
 
 **Assumptions (research queue):**
